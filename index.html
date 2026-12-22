@@ -870,14 +870,14 @@ a:hover{color:var(--ink)}
               <div class="col c-b">
                 <img class="tile" src="images/op-bars.jpg" alt="">
                 <img class="tile" src="images/shelter-a.jpg" alt="">
-                <img class="tile" src="images/cook-b.jpg" alt="">
+                <img class="tile" src="images/studyon-b.jpg" alt="">
                 <img class="tile" src="images/op-full.jpg" alt="">
                 <img class="tile" src="images/lune-b.jpg" alt="">
                 <img class="tile" src="images/ai-bar.jpg" alt="">
                 <img class="tile" src="images/snap-b.jpg" alt="">
               </div>
               <div class="col c-a">
-                <img class="tile" src="images/cook-a.jpg" alt="">
+                <img class="tile" src="images/studyon-a.jpg" alt="">
                 <img class="tile" src="images/op-doors.jpg" alt="">
                 <img class="tile" src="images/weather-b.jpg" alt="">
                 <img class="tile" src="images/ai-chatlog.jpg" alt="">
@@ -1147,6 +1147,23 @@ a:hover{color:var(--ink)}
             </div>
           </article>
 
+          <article data-cat="personal" class="card c2 pc lift" id="p-studyon">
+            <div class="vis photo">
+              <img class="shot" src="images/studyon-card.jpg" alt="스터디온 홈·라이브 룸·주간 통계 화면" style="object-position: center">
+            </div>
+            <div class="pbody">
+              <div class="pmeta"><span class="period">2026</span><span class="badge on">비공개 테스트 중</span></div>
+              <h3 class="pt">스터디온</h3>
+              <p class="pd">카메라를 켜고 함께 공부하는 라이브 룸에 공부 타이머, 플래너, 그룹 랭킹을 더한 공부 앱. Spring Boot 서버와 Flutter 앱을 만들고, 영상 서버와 TURN 서버까지 직접 운영합니다.</p>
+              <ul class="pts">
+                <li>LiveKit SFU 영상 룸과 coturn TURN — 시간 제한 자격증명, 사설망 중계 차단</li>
+                <li>공부 시간은 서버가 판정해 랭킹 조작을 막고, 오프라인 기록도 나중에 맞춤</li>
+                <li>Spring Modulith 모듈형 모놀리스, Redis 랭킹과 STOMP 실시간 상태</li>
+              </ul>
+              <div class="tags"><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Flutter</span><span class="tag">LiveKit</span><span class="tag">WebRTC</span></div>
+            </div>
+          </article>
+
           <article data-cat="personal" class="card c2 pc lift" id="p-link">
             <div class="vis photo">
               <img class="shot" src="images/link-card.jpg" alt="Link 홈 피드·둘러보기·프로필 화면" style="object-position: center">
@@ -1161,6 +1178,9 @@ a:hover{color:var(--ink)}
                 <li>코인과 프리미엄 구독으로 이어지는 결제 흐름</li>
               </ul>
               <div class="tags"><span class="tag">NestJS</span><span class="tag">TypeORM</span><span class="tag">PostgreSQL</span><span class="tag">Flutter</span><span class="tag">Socket.IO</span><span class="tag">LiveKit</span></div>
+              <a class="more" href="https://play.google.com/store/apps/details?id=pixel.link.app">Google Play
+                <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+              </a>
             </div>
           </article>
 
@@ -1169,7 +1189,7 @@ a:hover{color:var(--ink)}
               <img class="shot" src="images/lune-card.jpg" alt="Lune 다크 테마 탐색·프로필·대화 화면" style="object-position: center">
             </div>
             <div class="pbody">
-              <div class="pmeta"><span class="period">2026</span><span class="badge on">비공개 테스트</span></div>
+              <div class="pmeta"><span class="period">2026</span><span class="badge on">출시</span></div>
               <h3 class="pt">Lune</h3>
               <p class="pd">관심사와 지역으로 새로운 사람을 찾고, 채팅·음성·영상 통화로 대화하는 1:1 소셜 앱.</p>
               <ul class="pts">
@@ -1178,6 +1198,9 @@ a:hover{color:var(--ink)}
                 <li>휴대폰 본인인증, 신고·차단·금칙어 감지로 안전한 대화 환경</li>
               </ul>
               <div class="tags"><span class="tag">WebRTC</span><span class="tag">coturn</span><span class="tag">FCM</span><span class="tag">AWS</span><span class="tag">Terraform</span></div>
+              <a class="more" href="https://play.google.com/store/apps/details?id=pixel.lune.app">Google Play
+                <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+              </a>
             </div>
           </article>
 
@@ -1186,7 +1209,7 @@ a:hover{color:var(--ink)}
               <img class="shot" src="images/snap-card.jpg" alt="Snapmark 보관함·확인 후 저장·사이트 화면" style="object-position: center">
             </div>
             <div class="pbody">
-              <div class="pmeta"><span class="period">2026</span><span class="badge on">출시 중</span></div>
+              <div class="pmeta"><span class="period">2026</span><span class="badge on">출시</span></div>
               <h3 class="pt">Snapmark</h3>
               <p class="pd">스크린샷 속 주소와 글자를 읽어 북마크로 보관하는 Android 앱. 글자 인식은 기기 안에서만 처리하고, 북마크는 주소의 사이트별로 자동 분류합니다.</p>
               <ul class="pts">
@@ -1195,6 +1218,9 @@ a:hover{color:var(--ink)}
                 <li>제목·주소·화면 속 글자까지 검색하고, 찾은 위치를 형광펜으로 표시</li>
               </ul>
               <div class="tags"><span class="tag">Flutter</span><span class="tag">Android</span></div>
+              <a class="more" href="https://play.google.com/store/apps/details?id=pixel.snapmark.app">Google Play
+                <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+              </a>
             </div>
           </article>
 
@@ -1215,11 +1241,11 @@ a:hover{color:var(--ink)}
 
           <article data-cat="personal" class="card c2 pc lift">
             <div class="vis photo">
-              <img class="shot" src="images/ai-dash.jpg" alt="AI 캐릭터 채팅 관리자 콘솔 대시보드 화면">
+              <img class="shot" src="images/ai-dash.jpg" alt="이오 - AI 캐릭터 채팅 관리자 콘솔 대시보드 화면">
             </div>
             <div class="pbody">
-              <div class="pmeta"><span class="period">2026</span><span class="badge on">개발 중</span></div>
-              <h3 class="pt">AI 캐릭터 채팅</h3>
+              <div class="pmeta"><span class="period">2026</span><span class="badge on">출시</span></div>
+              <h3 class="pt">이오 - AI 캐릭터 채팅</h3>
               <p class="pd">AI 캐릭터와 1:1로 대화하는 채팅 서비스. 사용자 앱과 함께, 캐릭터 검토·자동 생성과 신고·매출을 다루는 운영자용 관리자 콘솔까지 설계했습니다.</p>
               <ul class="pts">
                 <li>무료 횟수 · 코인 · 구독을 묶은 과금 구조와 결제·환불 흐름</li>
@@ -1227,23 +1253,9 @@ a:hover{color:var(--ink)}
                 <li>역할별 권한, 위험 조치 사유 기록, 대화 열람 감사 기록</li>
               </ul>
               <div class="tags"><span class="tag">NestJS</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Ollama</span><span class="tag">Flutter</span></div>
-            </div>
-          </article>
-
-          <article data-cat="personal" class="card c2 pc lift">
-            <div class="vis photo">
-              <img class="shot" src="images/cook-card.jpg" alt="AI 쿠킹 홈·레시피 생성·완료 화면" style="object-position: center">
-            </div>
-            <div class="pbody">
-              <div class="pmeta"><span class="period">2026</span><span class="badge">개인</span></div>
-              <h3 class="pt">AI 쿠킹</h3>
-              <p class="pd">냉장고 재료와 가족의 취향·알레르기를 이해하고, 메뉴 추천부터 AI 레시피 생성, 장보기, 요리 가이드까지 돕는 AI 요리 비서 앱.</p>
-              <ul class="pts">
-                <li>보유 재료와 유통기한을 고려한 오늘의 메뉴 추천</li>
-                <li>사진·말로 재료 입력, 인원·맵기·알레르기에 맞춘 AI 레시피 생성</li>
-                <li>장보기 목록과 냉장고 재고 연동</li>
-              </ul>
-              <div class="tags"><span class="tag">NestJS</span><span class="tag">PostgreSQL</span><span class="tag">Flutter</span></div>
+              <a class="more" href="https://play.google.com/store/apps/details?id=pixel.io.app">Google Play
+                <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+              </a>
             </div>
           </article>
 
@@ -1252,7 +1264,7 @@ a:hover{color:var(--ink)}
               <img class="shot" src="images/weather-card.jpg" alt="오늘날씨 날씨별 다이내믹 테마 홈 화면 5종" style="object-position: center">
             </div>
             <div class="pbody">
-              <div class="pmeta"><span class="period">2026</span><span class="badge on">개발 중</span></div>
+              <div class="pmeta"><span class="period">2026</span><span class="badge on">비공개 테스트 중</span></div>
               <h3 class="pt">오늘날씨</h3>
               <p class="pd">날씨와 시간대에 따라 화면 테마가 바뀌는 Android 날씨 앱. 예보·대기질·생활지수·특보에 AI 브리핑, 위젯·푸시, 레이더 지도까지 담아 Play 스토어 출시를 준비하고 있습니다.</p>
               <ul class="pts">
@@ -1264,16 +1276,6 @@ a:hover{color:var(--ink)}
             </div>
           </article>
 
-          <article data-cat="personal" class="card c4 mini lift">
-            <span class="mini-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"></path></svg></span>
-            <div class="pmeta"><span class="period">2025</span><span class="badge">개인</span></div>
-            <h3 class="pt">주식 자동매매 시스템</h3>
-            <p class="pd">전략 패턴으로 매매 로직을 교체할 수 있게 설계하고, 시세 수집 파이프라인과 실행 엔진을 분리했습니다.</p>
-            <div class="tags"><span class="tag">TypeScript</span><span class="tag">NestJS</span><span class="tag">전략 패턴</span></div>
-            <a class="more" href="https://github.com/suman-kim/auto-trade-server">GitHub
-              <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-            </a>
-          </article>
 
         
 </div>
