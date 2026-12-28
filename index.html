@@ -784,7 +784,7 @@ a:hover{color:var(--ink)}
                         <p class="iv-p iv-r" style="--d: .65s">회사 밖에서도 개인 프로젝트 9개를 직접 설계하고 구현했습니다.</p>
                         <div class="iv-stats">
                             <div class="iv-stat iv-r" style="--d: .86s"><b>5<span class="iv-acc">+</span></b><span>년 실무 경력</span></div>
-                            <div class="iv-stat iv-r" style="--d: .97s"><b>13</b><span>설계·구현 프로젝트</span></div>
+                            <div class="iv-stat iv-r" style="--d: .97s"><b>14</b><span>설계·구현 프로젝트</span></div>
                             <div class="iv-stat iv-r" style="--d: 1.08s"><b>5</b><span>보유 자격증</span></div>
                         </div>
                     </div>
@@ -854,7 +854,7 @@ a:hover{color:var(--ink)}
                 <img class="tile" src="images/op-full.jpg" alt="">
                 <img class="tile" src="images/ai-bar.jpg" alt="">
                 <img class="tile" src="images/link-b.jpg" alt="">
-                <img class="tile" src="images/lune-a.jpg" alt="">
+                <img class="tile" src="images/localpick-a.jpg" alt="">
                 <img class="tile" src="images/is-full.jpg" alt="">
                 <img class="tile" src="images/snap-a.jpg" alt="">
               </div>
@@ -871,9 +871,9 @@ a:hover{color:var(--ink)}
                 <img class="tile" src="images/op-bars.jpg" alt="">
                 <img class="tile" src="images/shelter-a.jpg" alt="">
                 <img class="tile" src="images/studyon-b.jpg" alt="">
-                <img class="tile" src="images/op-full.jpg" alt="">
-                <img class="tile" src="images/lune-b.jpg" alt="">
-                <img class="tile" src="images/ai-bar.jpg" alt="">
+                <img class="tile" src="images/localpick-b.jpg" alt="">
+                <img class="tile" src="images/healthfit-a.jpg" alt="">
+                <img class="tile" src="images/healthfit-b.jpg" alt="">
                 <img class="tile" src="images/snap-b.jpg" alt="">
               </div>
               <div class="col c-a">
@@ -951,7 +951,7 @@ a:hover{color:var(--ink)}
         <div class="card stat">
           <span class="lbl">Projects</span>
           <div>
-            <div class="num">13</div>
+            <div class="num">14</div>
             <span class="stat-cap">설계·구현 프로젝트</span>
           </div>
         </div>
@@ -1184,21 +1184,21 @@ a:hover{color:var(--ink)}
             </div>
           </article>
 
-          <article data-cat="personal" class="card c2 pc lift" id="p-lune">
+          <article data-cat="personal" class="card c2 pc lift" id="p-localpick">
             <div class="vis photo">
-              <img class="shot" src="images/lune-card.jpg" alt="Lune 다크 테마 탐색·프로필·대화 화면" style="object-position: center">
+              <img class="shot" src="images/localpick-card.jpg" alt="로컬픽 홈·지도·가게 상세 화면" style="object-position: center">
             </div>
             <div class="pbody">
               <div class="pmeta"><span class="period">2026</span><span class="badge on">출시</span></div>
-              <h3 class="pt">Lune</h3>
-              <p class="pd">관심사와 지역으로 새로운 사람을 찾고, 채팅·음성·영상 통화로 대화하는 1:1 소셜 앱.</p>
+              <h3 class="pt">로컬픽</h3>
+              <p class="pd">지도앱에 나오지 않는 노점과 골목 가게를 이웃이 직접 올리고, 영업시간·메뉴·결제 방법을 함께 채워 가는 동네 지도 앱. NestJS 서버, 관리자 웹, Flutter 앱을 만들어 Google Play에 출시했습니다.</p>
               <ul class="pts">
-                <li>WebRTC 1:1 음성·영상 통화, coturn TURN 서버와 분 단위 코인 과금</li>
-                <li>CallKit VoIP 푸시·전체 화면 수신 알림과 FCM 메시지 알림</li>
-                <li>휴대폰 본인인증, 신고·차단·금칙어 감지로 안전한 대화 환경</li>
+                <li>가게 정보 수정은 기록으로 남기고, 잘못 바뀐 정보는 되돌리기</li>
+                <li>카카오 지도와 PostgreSQL 거리 계산으로 내 주변 가게 찾기, 위치는 저장하지 않음</li>
+                <li>사진 위치 정보(EXIF) 제거, 신고·걸러내기와 포인트·기여 랭킹</li>
               </ul>
-              <div class="tags"><span class="tag">WebRTC</span><span class="tag">coturn</span><span class="tag">FCM</span><span class="tag">AWS</span><span class="tag">Terraform</span></div>
-              <a class="more" href="https://play.google.com/store/apps/details?id=pixel.lune.app">Google Play
+              <div class="tags"><span class="tag">NestJS</span><span class="tag">TypeORM</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">Kakao Map</span></div>
+              <a class="more" href="https://play.google.com/store/apps/details?id=pixel.localpick.app">Google Play
                 <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
               </a>
             </div>
@@ -1273,6 +1273,23 @@ a:hover{color:var(--ink)}
                 <li>AI 브리핑은 생성기 포트로 분리해 LLM을 바꿔 끼울 수 있게 설계</li>
               </ul>
               <div class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">NestJS</span><span class="tag">TypeORM</span><span class="tag">MySQL</span><span class="tag">FCM</span></div>
+            </div>
+          </article>
+
+          <article data-cat="personal" class="card c2 pc lift" id="p-healthfit">
+            <div class="vis photo">
+              <img class="shot" src="images/healthfit-card.jpg" alt="헬스핏 오늘 컨디션·운동 화면과 워치 세트 기록 화면" style="object-position: center">
+            </div>
+            <div class="pbody">
+              <div class="pmeta"><span class="period">2026</span><span class="badge on">비공개 테스트 중</span></div>
+              <h3 class="pt">헬스핏</h3>
+              <p class="pd">갤럭시 워치로 근력운동 세트·무게·심박을 손목에서 기록하고, 수면·안정 시 심박·스트레스로 오늘 컨디션 점수와 운동 강도를 알려 주는 Android·Wear OS 앱. 건강 데이터는 서버 없이 기기 안에만 둡니다.</p>
+              <ul class="pts">
+                <li>Health Connect로 걸음·심박·수면을 읽고, 운동 기록은 다시 써서 삼성 헬스에서도 보임</li>
+                <li>워치 심박 간격(IBI)으로 HRV를 계산해 내 평소 값과 비교한 스트레스 점수</li>
+                <li>컨디션 점수 항목을 전략 패턴으로 나누고, 도메인은 순수 Kotlin 모듈로 시험</li>
+              </ul>
+              <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Wear OS</span><span class="tag">Health Connect</span><span class="tag">Room</span></div>
             </div>
           </article>
 
